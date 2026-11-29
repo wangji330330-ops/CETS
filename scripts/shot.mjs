@@ -14,6 +14,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const child = spawn(EDGE, [
   '--headless=new', '--disable-gpu', '--no-first-run', '--no-default-browser-check',
   '--hide-scrollbars', '--disable-extensions', '--mute-audio',
+  ...(process.env.SHOT_PROXY ? [`--proxy-server=${process.env.SHOT_PROXY}`] : []),
   `--remote-debugging-port=${port}`, `--user-data-dir=${userDataDir}`, 'about:blank'
 ], { stdio: 'ignore' });
 

@@ -3,8 +3,31 @@
 四级（CET-4）13 天冲刺学习应用：**625 个高频词卡（间隔复习）、同义替换测验、写作/翻译模板、听力 12 场景、13 天打卡计划**。
 同一套内容同时提供**网页版**（GitHub Pages）与**安卓 APK**（离线可用，启动自检更新）。
 
-- 线上地址（部署后）：<https://wangji330330-ops.github.io/CETS/>
-- APK 直链：`/download/cet4.apk`（约 0.2 MB）
+> **已上线**：<https://wangji330330-ops.github.io/CETS/>
+> APK 直链：<https://wangji330330-ops.github.io/CETS/download/cet4.apk>（约 0.2 MB）
+> 仓库：<https://github.com/wangji330330-ops/CETS>（Pages 源：main / 根目录）
+
+---
+
+## 0. 在这台机器上怎么推送（重要）
+
+本机系统 DNS **无法解析 github.com**（`Could not resolve host`，8.8.8.8 也超时），但通过阿里 DoH 能拿到真实 IP。
+所以仓库里带了一个本地 CONNECT 代理 `scripts/ghproxy.py`，它按主机名做 DoH 解析后直连真实 IP，TLS 仍由 git 自己完成（证书有效，不用关 `sslVerify`）。
+
+```powershell
+# 一键：自动起代理 → commit → push
+powershell -ExecutionPolicy Bypass -File scripts\push.ps1 -Message "content: 新增 20 词"
+```
+
+也可以手动：
+
+```powershell
+python scripts\ghproxy.py 8899              # 另开一个窗口常驻
+git config http.proxy http://127.0.0.1:8899 # 已经配好，重新克隆时需要再设
+git push origin main
+```
+
+> 认证用系统凭据管理器里的 GitHub 凭据（账号 `wangji330330-ops`），无需再输 token。
 
 ---
 
@@ -25,9 +48,10 @@ CETS/
 └─ scripts/                构建脚本（内容合并、图标、APK 打包、截图自检）
 ```
 
-## 2. 部署到 GitHub Pages（3 步）
+## 2. 部署到 GitHub Pages（已完成，此处留档）
 
-仓库已经是 `wangji330330-ops/CETS` 的形式，直接推上去即可：
+仓库 `wangji330330-ops/CETS` 已推送 main，Pages 已启用（Sources: main / root，`https_enforced: true`）。
+换机器或要重建站点时：
 
 ```bash
 cd CETS

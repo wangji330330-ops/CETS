@@ -15,3 +15,6 @@ android-src/assets/
 
 # 自检截图（本地验证用）
 _shots_file/
+
+# 线上截图
+_shots_live/
