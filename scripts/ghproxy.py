@@ -62,6 +62,7 @@ def resolve(host):
 
 
 def pipe(a, b):
+    """单向搬运，结束只做半关闭（SHUT_WR），让对端有机会发完剩余数据再断。"""
     try:
         while True:
             data = a.recv(65536)
@@ -71,11 +72,10 @@ def pipe(a, b):
     except Exception:
         pass
     finally:
-        for s in (a, b):
-            try:
-                s.shutdown(socket.SHUT_RDWR)
-            except Exception:
-                pass
+        try:
+            b.shutdown(socket.SHUT_WR)
+        except Exception:
+            pass
 
 
 def handle(client):
@@ -109,7 +109,7 @@ def handle(client):
         t = threading.Thread(target=pipe, args=(client, upstream), daemon=True)
         t.start()
         pipe(upstream, client)
-        t.join(timeout=30)
+        t.join(timeout=60)
     except Exception as e:
         sys.stderr.write(f"[proxy] {e}\n")
     finally:

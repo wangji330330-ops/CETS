@@ -24,5 +24,5 @@ git -c user.name="wangji330330-ops" `
     -c user.email="334927522+wangji330330-ops@users.noreply.github.com" `
     commit -m $Message
 if ($LASTEXITCODE -ne 0) { Write-Host "没有需要提交的改动，直接推送。" }
-git push origin main
+git -c http.sslBackend=openssl push origin main
 Write-Host "完成：https://wangji330330-ops.github.io/CETS/"

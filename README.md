@@ -129,3 +129,5 @@ git add -A && git commit -m "content: v1.0.1" && git push
 
 词表、词组、同义替换、写作模板、翻译词库、13 天计划均整理自本项目的四级冲刺手册（`../CET4冲刺/cet4.html`，同目录另有 55 页 PDF），
 并按考试主题重新分组、补充例句，便于在 App 中做间隔复习与测验。
+> �� git push �� schannel: server closed abruptly���� -c http.sslBackend=openssl���ű����Ѿ����ϣ��ֿ� config Ҳ���裩��
+
