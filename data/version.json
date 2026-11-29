@@ -1,0 +1,11 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "date": "2026-11-30",
+  "apk": "download/cet4.apk",
+  "size": "0.20 MB",
+  "sizeBytes": 210484,
+  "sha256": "cb79edbc031a7180262c415048d618d4836e23e546682b836a335fbdc0484767",
+  "notes": "首个版本：625 词卡、同义替换测验、写作翻译模板、13 天计划",
+  "minSdk": 21
+}

@@ -1,0 +1,3445 @@
+{
+"words": [
+{
+"w": "technology",
+"p": "n.",
+"z": "技术；information technology 信息技术",
+"t": "tech",
+"l": 1
+},
+{
+"w": "technological",
+"p": "adj.",
+"z": "技术的；technological progress 技术进步",
+"t": "tech",
+"l": 1
+},
+{
+"w": "artificial",
+"p": "adj.",
+"z": "人造的、人工的；artificial intelligence (AI) 人工智能",
+"t": "tech",
+"l": 1
+},
+{
+"w": "intelligence",
+"p": "n.",
+"z": "智力、智能；情报",
+"t": "tech",
+"l": 1
+},
+{
+"w": "digital",
+"p": "adj.",
+"z": "数字的；digital devices / the digital age",
+"t": "tech",
+"l": 1
+},
+{
+"w": "device",
+"p": "n.",
+"z": "设备、装置；mobile devices 移动设备",
+"t": "tech",
+"l": 1
+},
+{
+"w": "platform",
+"p": "n.",
+"z": "平台；online learning platforms",
+"t": "tech",
+"l": 1
+},
+{
+"w": "application",
+"p": "n.",
+"z": "应用程序；申请；apply for 申请",
+"t": "tech",
+"l": 1
+},
+{
+"w": "access",
+"p": "v./n.",
+"z": "访问、获取；have access to the Internet 能上网",
+"t": "tech",
+"l": 1
+},
+{
+"w": "network",
+"p": "n.",
+"z": "网络；social network 社交网络",
+"t": "tech",
+"l": 1
+},
+{
+"w": "data",
+"p": "n.",
+"z": "数据（复数名词）；personal data 个人数据",
+"t": "tech",
+"l": 1
+},
+{
+"w": "virtual",
+"p": "adj.",
+"z": "虚拟的；virtual meetings / virtual reality",
+"t": "tech",
+"l": 1
+},
+{
+"w": "remote",
+"p": "adj.",
+"z": "远程的；偏远的；remote work 远程办公",
+"t": "tech",
+"l": 1
+},
+{
+"w": "efficient",
+"p": "adj.",
+"z": "高效的；energy-efficient 节能的",
+"t": "tech",
+"l": 1
+},
+{
+"w": "efficiency",
+"p": "n.",
+"z": "效率；improve efficiency",
+"t": "tech",
+"l": 1
+},
+{
+"w": "convenient",
+"p": "adj.",
+"z": "方便的；convenience n. 便利",
+"t": "tech",
+"l": 1
+},
+{
+"w": "automatic",
+"p": "adj.",
+"z": "自动的；automatically adv. 自动地",
+"t": "tech",
+"l": 1
+},
+{
+"w": "transform",
+"p": "v.",
+"z": "（彻底）改变、转变；transform...into...",
+"t": "tech",
+"l": 1
+},
+{
+"w": "innovation",
+"p": "n.",
+"z": "创新；innovative adj. 有创意的",
+"t": "tech",
+"l": 1
+},
+{
+"w": "upgrade",
+"p": "v./n.",
+"z": "升级；upgrade the system",
+"t": "tech",
+"l": 1
+},
+{
+"w": "install",
+"p": "v.",
+"z": "安装；installation n.",
+"t": "tech",
+"l": 1
+},
+{
+"w": "operate",
+"p": "v.",
+"z": "操作、运转；operation n. 手术、运营",
+"t": "tech",
+"l": 1
+},
+{
+"w": "privacy",
+"p": "n.",
+"z": "隐私；protect personal privacy",
+"t": "tech",
+"l": 1
+},
+{
+"w": "security",
+"p": "n.",
+"z": "安全、保障；national security",
+"t": "tech",
+"l": 1
+},
+{
+"w": "screen",
+"p": "n./v.",
+"z": "屏幕；筛查；screen time 屏幕使用时间",
+"t": "tech",
+"l": 1
+},
+{
+"w": "battery",
+"p": "n.",
+"z": "电池；charge the battery 给电池充电",
+"t": "tech",
+"l": 1
+},
+{
+"w": "charge",
+"p": "v./n.",
+"z": "充电；收费；指控；free of charge 免费",
+"t": "tech",
+"l": 1
+},
+{
+"w": "signal",
+"p": "n./v.",
+"z": "信号；示意",
+"t": "tech",
+"l": 1
+},
+{
+"w": "wireless",
+"p": "adj.",
+"z": "无线的；wireless network",
+"t": "tech",
+"l": 1
+},
+{
+"w": "robot",
+"p": "n.",
+"z": "机器人；robotics 机器人技术",
+"t": "tech",
+"l": 1
+},
+{
+"w": "manual",
+"p": "adj./n.",
+"z": "手工的、手动的；手册（与 automatic 对立，常考对比）",
+"t": "tech",
+"l": 1
+},
+{
+"w": "replace",
+"p": "v.",
+"z": "取代；replace A with B 用 B 取代 A",
+"t": "tech",
+"l": 1
+},
+{
+"w": "rely",
+"p": "v.",
+"z": "依赖；rely on = depend on；reliance n.",
+"t": "tech",
+"l": 1
+},
+{
+"w": "addicted",
+"p": "adj.",
+"z": "上瘾的；be addicted to phones；addiction n.",
+"t": "tech",
+"l": 1
+},
+{
+"w": "distraction",
+"p": "n.",
+"z": "分心之物；distract sb. from sth.",
+"t": "tech",
+"l": 1
+},
+{
+"w": "breakthrough",
+"p": "n.",
+"z": "突破；make a breakthrough",
+"t": "tech",
+"l": 1
+},
+{
+"w": "algorithm",
+"p": "n.",
+"z": "算法（近年阅读高频，认识即可）",
+"t": "tech",
+"l": 1
+},
+{
+"w": "gadget",
+"p": "n.",
+"z": "小装置、小玩意（听力高频）",
+"t": "tech",
+"l": 1
+},
+{
+"w": "academic",
+"p": "adj.",
+"z": "学业的、学术的；academic performance 学业表现",
+"t": "edu",
+"l": 1
+},
+{
+"w": "major",
+"p": "n./adj./v.",
+"z": "专业；主要的；major in 主修",
+"t": "edu",
+"l": 1
+},
+{
+"w": "course",
+"p": "n.",
+"z": "课程；take / drop a course 选课／退课",
+"t": "edu",
+"l": 1
+},
+{
+"w": "lecture",
+"p": "n./v.",
+"z": "讲座、课；attend a lecture",
+"t": "edu",
+"l": 1
+},
+{
+"w": "assignment",
+"p": "n.",
+"z": "作业、任务；hand in the assignment",
+"t": "edu",
+"l": 1
+},
+{
+"w": "essay",
+"p": "n.",
+"z": "短文、论文；write an essay on...",
+"t": "edu",
+"l": 1
+},
+{
+"w": "thesis",
+"p": "n.",
+"z": "论文、论点",
+"t": "edu",
+"l": 1
+},
+{
+"w": "deadline",
+"p": "n.",
+"z": "截止日期；meet the deadline 赶上截止",
+"t": "edu",
+"l": 1
+},
+{
+"w": "semester",
+"p": "n.",
+"z": "学期（美式）；term（英式）",
+"t": "edu",
+"l": 1
+},
+{
+"w": "schedule",
+"p": "n./v.",
+"z": "日程、时间表；安排；a tight schedule",
+"t": "edu",
+"l": 1
+},
+{
+"w": "register",
+"p": "v.",
+"z": "注册、登记；registration n. 注册",
+"t": "edu",
+"l": 1
+},
+{
+"w": "scholarship",
+"p": "n.",
+"z": "奖学金；win a scholarship",
+"t": "edu",
+"l": 1
+},
+{
+"w": "tuition",
+"p": "n.",
+"z": "学费；tuition fees",
+"t": "edu",
+"l": 1
+},
+{
+"w": "degree",
+"p": "n.",
+"z": "学位；程度；bachelor's degree 学士学位",
+"t": "edu",
+"l": 1
+},
+{
+"w": "graduate",
+"p": "v./n.",
+"z": "毕业；毕业生；graduate from",
+"t": "edu",
+"l": 1
+},
+{
+"w": "undergraduate",
+"p": "n.",
+"z": "本科生（听力、阅读高频身份词）",
+"t": "edu",
+"l": 1
+},
+{
+"w": "professor",
+"p": "n.",
+"z": "教授；associate professor 副教授",
+"t": "edu",
+"l": 1
+},
+{
+"w": "tutor",
+"p": "n./v.",
+"z": "导师、家教；辅导",
+"t": "edu",
+"l": 1
+},
+{
+"w": "curriculum",
+"p": "n.",
+"z": "课程体系、教学大纲",
+"t": "edu",
+"l": 1
+},
+{
+"w": "discipline",
+"p": "n./v.",
+"z": "纪律；学科；管教",
+"t": "edu",
+"l": 1
+},
+{
+"w": "concentrate",
+"p": "v.",
+"z": "集中（注意力）；concentrate on",
+"t": "edu",
+"l": 1
+},
+{
+"w": "memorize",
+"p": "v.",
+"z": "记忆、背诵；memorize words",
+"t": "edu",
+"l": 1
+},
+{
+"w": "review",
+"p": "v./n.",
+"z": "复习；评论；review notes",
+"t": "edu",
+"l": 1
+},
+{
+"w": "pass",
+"p": "v.",
+"z": "通过；pass the exam；fail 不及格",
+"t": "edu",
+"l": 1
+},
+{
+"w": "compulsory",
+"p": "adj.",
+"z": "必修的、强制的；compulsory education 义务教育",
+"t": "edu",
+"l": 1
+},
+{
+"w": "optional",
+"p": "adj.",
+"z": "选修的、可选的（与 compulsory 对立）",
+"t": "edu",
+"l": 1
+},
+{
+"w": "qualified",
+"p": "adj.",
+"z": "合格的、有资格的；be qualified for",
+"t": "edu",
+"l": 1
+},
+{
+"w": "certificate",
+"p": "n.",
+"z": "证书；a language certificate",
+"t": "edu",
+"l": 1
+},
+{
+"w": "knowledge",
+"p": "n.",
+"z": "知识（不可数）；a wide range of knowledge",
+"t": "edu",
+"l": 1
+},
+{
+"w": "practical",
+"p": "adj.",
+"z": "实用的；practical skills 实用技能",
+"t": "edu",
+"l": 1
+},
+{
+"w": "theoretical",
+"p": "adj.",
+"z": "理论的（常与 practical 对比出题）",
+"t": "edu",
+"l": 1
+},
+{
+"w": "motivate",
+"p": "v.",
+"z": "激励；motivation n. 动力",
+"t": "edu",
+"l": 1
+},
+{
+"w": "environment",
+"p": "n.",
+"z": "环境；environmental protection 环境保护",
+"t": "env",
+"l": 1
+},
+{
+"w": "pollution",
+"p": "n.",
+"z": "污染；air / water / noise pollution",
+"t": "env",
+"l": 1
+},
+{
+"w": "pollutant",
+"p": "n.",
+"z": "污染物",
+"t": "env",
+"l": 1
+},
+{
+"w": "emission",
+"p": "n.",
+"z": "排放（物）；carbon emissions 碳排放",
+"t": "env",
+"l": 1
+},
+{
+"w": "carbon",
+"p": "n.",
+"z": "碳；low-carbon life 低碳生活",
+"t": "env",
+"l": 1
+},
+{
+"w": "renewable",
+"p": "adj.",
+"z": "可再生的；renewable energy 可再生能源",
+"t": "env",
+"l": 1
+},
+{
+"w": "sustainable",
+"p": "adj.",
+"z": "可持续的；sustainable development",
+"t": "env",
+"l": 1
+},
+{
+"w": "conserve",
+"p": "v.",
+"z": "节约、保护；conserve water / energy",
+"t": "env",
+"l": 1
+},
+{
+"w": "conservation",
+"p": "n.",
+"z": "保护、保存；wildlife conservation",
+"t": "env",
+"l": 1
+},
+{
+"w": "recycle",
+"p": "v.",
+"z": "回收利用；recycling n.",
+"t": "env",
+"l": 1
+},
+{
+"w": "waste",
+"p": "n./v.",
+"z": "浪费；废物；food waste 食物浪费",
+"t": "env",
+"l": 1
+},
+{
+"w": "landfill",
+"p": "n.",
+"z": "垃圾填埋场（阅读常见）",
+"t": "env",
+"l": 1
+},
+{
+"w": "plastic",
+"p": "n./adj.",
+"z": "塑料（的）；plastic bags",
+"t": "env",
+"l": 1
+},
+{
+"w": "disposable",
+"p": "adj.",
+"z": "一次性的、可抛弃的",
+"t": "env",
+"l": 1
+},
+{
+"w": "ecosystem",
+"p": "n.",
+"z": "生态系统",
+"t": "env",
+"l": 1
+},
+{
+"w": "species",
+"p": "n.",
+"z": "物种（单复数同形）",
+"t": "env",
+"l": 1
+},
+{
+"w": "extinction",
+"p": "n.",
+"z": "灭绝；be at risk of extinction",
+"t": "env",
+"l": 1
+},
+{
+"w": "habitat",
+"p": "n.",
+"z": "栖息地",
+"t": "env",
+"l": 1
+},
+{
+"w": "drought",
+"p": "n.",
+"z": "干旱",
+"t": "env",
+"l": 1
+},
+{
+"w": "flood",
+"p": "n./v.",
+"z": "洪水；淹没",
+"t": "env",
+"l": 1
+},
+{
+"w": "climate",
+"p": "n.",
+"z": "气候；climate change 气候变化",
+"t": "env",
+"l": 1
+},
+{
+"w": "global warming",
+"p": "n.",
+"z": "全球变暖",
+"t": "env",
+"l": 1
+},
+{
+"w": "fossil fuel",
+"p": "n.",
+"z": "化石燃料",
+"t": "env",
+"l": 1
+},
+{
+"w": "solar",
+"p": "adj.",
+"z": "太阳能的；solar power",
+"t": "env",
+"l": 1
+},
+{
+"w": "electric",
+"p": "adj.",
+"z": "电动的；electric vehicles (EVs) 电动车",
+"t": "env",
+"l": 1
+},
+{
+"w": "eco-friendly",
+"p": "adj.",
+"z": "环保的（写作可替换 environmentally friendly）",
+"t": "env",
+"l": 1
+},
+{
+"w": "awareness",
+"p": "n.",
+"z": "意识；raise public awareness of...",
+"t": "env",
+"l": 1
+},
+{
+"w": "urgent",
+"p": "adj.",
+"z": "紧迫的；an urgent problem",
+"t": "env",
+"l": 1
+},
+{
+"w": "severe",
+"p": "adj.",
+"z": "严重的、严峻的",
+"t": "env",
+"l": 1
+},
+{
+"w": "threaten",
+"p": "v.",
+"z": "威胁；pose a threat to 对……构成威胁",
+"t": "env",
+"l": 1
+},
+{
+"w": "health",
+"p": "n.",
+"z": "健康；mental / physical health 心理／身体健康",
+"t": "health",
+"l": 1
+},
+{
+"w": "healthy",
+"p": "adj.",
+"z": "健康的；a healthy diet / lifestyle",
+"t": "health",
+"l": 1
+},
+{
+"w": "diet",
+"p": "n.",
+"z": "饮食；节食；a balanced diet 均衡饮食",
+"t": "health",
+"l": 1
+},
+{
+"w": "nutrition",
+"p": "n.",
+"z": "营养；nutritional adj.",
+"t": "health",
+"l": 1
+},
+{
+"w": "obesity",
+"p": "n.",
+"z": "肥胖（近年高频社会话题）",
+"t": "health",
+"l": 1
+},
+{
+"w": "exercise",
+"p": "n./v.",
+"z": "锻炼；take regular exercise",
+"t": "health",
+"l": 1
+},
+{
+"w": "physical",
+"p": "adj.",
+"z": "身体的、物理的；physical activity",
+"t": "health",
+"l": 1
+},
+{
+"w": "mental",
+"p": "adj.",
+"z": "心理的、精神的；mental health / stress",
+"t": "health",
+"l": 1
+},
+{
+"w": "stress",
+"p": "n./v.",
+"z": "压力；强调；under great stress",
+"t": "health",
+"l": 1
+},
+{
+"w": "pressure",
+"p": "n.",
+"z": "压力；under pressure；peer pressure",
+"t": "health",
+"l": 1
+},
+{
+"w": "anxiety",
+"p": "n.",
+"z": "焦虑；anxious adj. 焦虑的",
+"t": "health",
+"l": 1
+},
+{
+"w": "depression",
+"p": "n.",
+"z": "抑郁（症）；depressed adj.",
+"t": "health",
+"l": 1
+},
+{
+"w": "symptom",
+"p": "n.",
+"z": "症状、征兆",
+"t": "health",
+"l": 1
+},
+{
+"w": "diagnose",
+"p": "v.",
+"z": "诊断；diagnosis n.",
+"t": "health",
+"l": 1
+},
+{
+"w": "treatment",
+"p": "n.",
+"z": "治疗；对待；medical treatment",
+"t": "health",
+"l": 1
+},
+{
+"w": "cure",
+"p": "v./n.",
+"z": "治愈；cure sb. of sth.",
+"t": "health",
+"l": 1
+},
+{
+"w": "patient",
+"p": "n./adj.",
+"z": "病人；耐心的；be patient with",
+"t": "health",
+"l": 1
+},
+{
+"w": "physician",
+"p": "n.",
+"z": "内科医生（阅读常见）",
+"t": "health",
+"l": 1
+},
+{
+"w": "surgery",
+"p": "n.",
+"z": "外科手术",
+"t": "health",
+"l": 1
+},
+{
+"w": "vaccine",
+"p": "n.",
+"z": "疫苗；vaccinate v. 接种",
+"t": "health",
+"l": 1
+},
+{
+"w": "immunity",
+"p": "n.",
+"z": "免疫力；immune system 免疫系统",
+"t": "health",
+"l": 1
+},
+{
+"w": "infection",
+"p": "n.",
+"z": "感染；be infected with",
+"t": "health",
+"l": 1
+},
+{
+"w": "chronic",
+"p": "adj.",
+"z": "慢性的；chronic disease 慢性病",
+"t": "health",
+"l": 1
+},
+{
+"w": "recover",
+"p": "v.",
+"z": "康复、恢复；recover from illness",
+"t": "health",
+"l": 1
+},
+{
+"w": "relax",
+"p": "v.",
+"z": "放松；relaxation n.",
+"t": "health",
+"l": 1
+},
+{
+"w": "sleep",
+"p": "n./v.",
+"z": "睡眠；lack of sleep 睡眠不足",
+"t": "health",
+"l": 1
+},
+{
+"w": "burnout",
+"p": "n.",
+"z": "过度疲劳、职业倦怠（近年新兴高频）",
+"t": "health",
+"l": 1
+},
+{
+"w": "well-being",
+"p": "n.",
+"z": "幸福感、身心健康（阅读态度题常客）",
+"t": "health",
+"l": 1
+},
+{
+"w": "life expectancy",
+"p": "n.",
+"z": "预期寿命",
+"t": "health",
+"l": 1
+},
+{
+"w": "therapy",
+"p": "n.",
+"z": "疗法、治疗；talk therapy",
+"t": "health",
+"l": 1
+},
+{
+"w": "economy",
+"p": "n.",
+"z": "经济；economic adj. 经济的；economical adj. 节约的（易混）",
+"t": "work",
+"l": 1
+},
+{
+"w": "industry",
+"p": "n.",
+"z": "工业、行业；industrial adj.",
+"t": "work",
+"l": 1
+},
+{
+"w": "market",
+"p": "n./v.",
+"z": "市场；营销；marketing n. 市场营销",
+"t": "work",
+"l": 1
+},
+{
+"w": "consumer",
+"p": "n.",
+"z": "消费者；consumption n. 消费",
+"t": "work",
+"l": 1
+},
+{
+"w": "purchase",
+"p": "v./n.",
+"z": "购买（比 buy 正式，写作可用）",
+"t": "work",
+"l": 1
+},
+{
+"w": "afford",
+"p": "v.",
+"z": "负担得起；can't afford to do",
+"t": "work",
+"l": 1
+},
+{
+"w": "budget",
+"p": "n./v.",
+"z": "预算；on a tight budget",
+"t": "work",
+"l": 1
+},
+{
+"w": "invest",
+"p": "v.",
+"z": "投资；invest in；investment n.",
+"t": "work",
+"l": 1
+},
+{
+"w": "profit",
+"p": "n./v.",
+"z": "利润；获利；make a profit",
+"t": "work",
+"l": 1
+},
+{
+"w": "expense",
+"p": "n.",
+"z": "花费、开支；at the expense of 以……为代价",
+"t": "work",
+"l": 1
+},
+{
+"w": "income",
+"p": "n.",
+"z": "收入；a steady income",
+"t": "work",
+"l": 1
+},
+{
+"w": "employment",
+"p": "n.",
+"z": "就业；unemployment n. 失业",
+"t": "work",
+"l": 1
+},
+{
+"w": "apply",
+"p": "v.",
+"z": "申请；应用；apply for a job / apply to",
+"t": "work",
+"l": 1
+},
+{
+"w": "applicant",
+"p": "n.",
+"z": "申请人（听力招聘场景高频）",
+"t": "work",
+"l": 1
+},
+{
+"w": "interview",
+"p": "n./v.",
+"z": "面试、采访；a job interview",
+"t": "work",
+"l": 1
+},
+{
+"w": "résumé / CV",
+"p": "n.",
+"z": "简历",
+"t": "work",
+"l": 1
+},
+{
+"w": "recruit",
+"p": "v.",
+"z": "招聘；recruitment n.",
+"t": "work",
+"l": 1
+},
+{
+"w": "employer / employee",
+"p": "n.",
+"z": "雇主／雇员（阅读常拿这两个做同义替换）",
+"t": "work",
+"l": 1
+},
+{
+"w": "colleague",
+"p": "n.",
+"z": "同事",
+"t": "work",
+"l": 1
+},
+{
+"w": "promotion",
+"p": "n.",
+"z": "晋升；促销；get a promotion",
+"t": "work",
+"l": 1
+},
+{
+"w": "salary / wage",
+"p": "n.",
+"z": "月薪／（计时）工资",
+"t": "work",
+"l": 1
+},
+{
+"w": "benefit",
+"p": "n./v.",
+"z": "福利、益处；受益；benefit from",
+"t": "work",
+"l": 1
+},
+{
+"w": "bonus",
+"p": "n.",
+"z": "奖金、额外好处",
+"t": "work",
+"l": 1
+},
+{
+"w": "retire",
+"p": "v.",
+"z": "退休；retirement n.",
+"t": "work",
+"l": 1
+},
+{
+"w": "part-time / full-time",
+"p": "adj.",
+"z": "兼职的／全职的（听力必考）",
+"t": "work",
+"l": 1
+},
+{
+"w": "shift",
+"p": "n./v.",
+"z": "轮班；转变；a night shift",
+"t": "work",
+"l": 1
+},
+{
+"w": "cooperate",
+"p": "v.",
+"z": "合作；cooperation n.；in cooperation with",
+"t": "work",
+"l": 1
+},
+{
+"w": "compete",
+"p": "v.",
+"z": "竞争；competition / competitive / competitor",
+"t": "work",
+"l": 1
+},
+{
+"w": "efficient workforce",
+"p": "n.",
+"z": "高效劳动力（写作可用）",
+"t": "work",
+"l": 1
+},
+{
+"w": "startup",
+"p": "n.",
+"z": "初创公司（近年科技+经济交叉话题）",
+"t": "work",
+"l": 1
+},
+{
+"w": "culture",
+"p": "n.",
+"z": "文化；cultural heritage 文化遗产",
+"t": "culture",
+"l": 1
+},
+{
+"w": "tradition",
+"p": "n.",
+"z": "传统；traditional adj.",
+"t": "culture",
+"l": 1
+},
+{
+"w": "heritage",
+"p": "n.",
+"z": "遗产（文化／自然）；翻译高频",
+"t": "culture",
+"l": 1
+},
+{
+"w": "custom",
+"p": "n.",
+"z": "习俗；local customs",
+"t": "culture",
+"l": 1
+},
+{
+"w": "festival",
+"p": "n.",
+"z": "节日；the Spring Festival 春节",
+"t": "culture",
+"l": 1
+},
+{
+"w": "ancestor",
+"p": "n.",
+"z": "祖先",
+"t": "culture",
+"l": 1
+},
+{
+"w": "ritual",
+"p": "n.",
+"z": "仪式、礼节",
+"t": "culture",
+"l": 1
+},
+{
+"w": "symbol",
+"p": "n./v.",
+"z": "象征；be a symbol of；symbolize v.",
+"t": "culture",
+"l": 1
+},
+{
+"w": "generation",
+"p": "n.",
+"z": "一代人；the younger generation",
+"t": "culture",
+"l": 1
+},
+{
+"w": "community",
+"p": "n.",
+"z": "社区、群体；the local community",
+"t": "culture",
+"l": 1
+},
+{
+"w": "society",
+"p": "n.",
+"z": "社会；social adj. 社会的",
+"t": "culture",
+"l": 1
+},
+{
+"w": "urban / rural",
+"p": "adj.",
+"z": "城市的／乡村的（对比出题常客）",
+"t": "culture",
+"l": 1
+},
+{
+"w": "migrate",
+"p": "v.",
+"z": "迁移；migration n.（人口流动话题）",
+"t": "culture",
+"l": 1
+},
+{
+"w": "population",
+"p": "n.",
+"z": "人口；aging population 人口老龄化",
+"t": "culture",
+"l": 1
+},
+{
+"w": "aging",
+"p": "adj.",
+"z": "老龄化的；the aging society",
+"t": "culture",
+"l": 1
+},
+{
+"w": "charity",
+"p": "n.",
+"z": "慈善；charitable adj.",
+"t": "culture",
+"l": 1
+},
+{
+"w": "volunteer",
+"p": "n./v.",
+"z": "志愿者；自愿做",
+"t": "culture",
+"l": 1
+},
+{
+"w": "donate",
+"p": "v.",
+"z": "捐赠；donation n.",
+"t": "culture",
+"l": 1
+},
+{
+"w": "equality",
+"p": "n.",
+"z": "平等；gender equality 性别平等",
+"t": "culture",
+"l": 1
+},
+{
+"w": "diversity",
+"p": "n.",
+"z": "多样性；cultural diversity",
+"t": "culture",
+"l": 1
+},
+{
+"w": "immigrant",
+"p": "n.",
+"z": "移民（人）；immigration n.",
+"t": "culture",
+"l": 1
+},
+{
+"w": "poverty",
+"p": "n.",
+"z": "贫困；live in poverty",
+"t": "culture",
+"l": 1
+},
+{
+"w": "welfare",
+"p": "n.",
+"z": "福利、福祉",
+"t": "culture",
+"l": 1
+},
+{
+"w": "harmony",
+"p": "n.",
+"z": "和谐；in harmony with",
+"t": "culture",
+"l": 1
+},
+{
+"w": "identity",
+"p": "n.",
+"z": "身份、认同；cultural identity",
+"t": "culture",
+"l": 1
+},
+{
+"w": "cuisine",
+"p": "n.",
+"z": "菜肴、烹饪（翻译中华美食必用）",
+"t": "culture",
+"l": 1
+},
+{
+"w": "craft",
+"p": "n./v.",
+"z": "手工艺；精心制作；traditional crafts",
+"t": "culture",
+"l": 1
+},
+{
+"w": "intangible",
+"p": "adj.",
+"z": "非物质的；intangible cultural heritage 非物质文化遗产",
+"t": "culture",
+"l": 1
+},
+{
+"w": "dynasty",
+"p": "n.",
+"z": "朝代；the Tang Dynasty",
+"t": "culture",
+"l": 1
+},
+{
+"w": "philosophy",
+"p": "n.",
+"z": "哲学、理念；Confucian philosophy 儒家思想",
+"t": "culture",
+"l": 1
+},
+{
+"w": "media",
+"p": "n.",
+"z": "媒体（复数）；social media 社交媒体",
+"t": "media",
+"l": 1
+},
+{
+"w": "journalist",
+"p": "n.",
+"z": "记者",
+"t": "media",
+"l": 1
+},
+{
+"w": "broadcast",
+"p": "v./n.",
+"z": "广播、播出",
+"t": "media",
+"l": 1
+},
+{
+"w": "publish",
+"p": "v.",
+"z": "出版、发布；publication n.",
+"t": "media",
+"l": 1
+},
+{
+"w": "audience",
+"p": "n.",
+"z": "观众、听众（集体名词）",
+"t": "media",
+"l": 1
+},
+{
+"w": "source",
+"p": "n.",
+"z": "来源、消息源；a reliable source",
+"t": "media",
+"l": 1
+},
+{
+"w": "reliable",
+"p": "adj.",
+"z": "可靠的；rely on（阅读高频褒义词）",
+"t": "media",
+"l": 1
+},
+{
+"w": "misleading",
+"p": "adj.",
+"z": "误导的；mislead v.",
+"t": "media",
+"l": 1
+},
+{
+"w": "fake",
+"p": "adj./n.",
+"z": "假的；fake news 假新闻",
+"t": "media",
+"l": 1
+},
+{
+"w": "rumor",
+"p": "n.",
+"z": "谣言",
+"t": "media",
+"l": 1
+},
+{
+"w": "spread",
+"p": "v./n.",
+"z": "传播、扩散",
+"t": "media",
+"l": 1
+},
+{
+"w": "click",
+"p": "v./n.",
+"z": "点击；clickbait 标题党",
+"t": "media",
+"l": 1
+},
+{
+"w": "content",
+"p": "n./adj.",
+"z": "内容；满足的；content creator 内容创作者",
+"t": "media",
+"l": 1
+},
+{
+"w": "advertisement",
+"p": "n.",
+"z": "广告（缩写 ad）；advertise v.",
+"t": "media",
+"l": 1
+},
+{
+"w": "brand",
+"p": "n./v.",
+"z": "品牌",
+"t": "media",
+"l": 1
+},
+{
+"w": "influence",
+"p": "n./v.",
+"z": "影响；have an influence on",
+"t": "media",
+"l": 1
+},
+{
+"w": "persuade",
+"p": "v.",
+"z": "说服；persuade sb. to do",
+"t": "media",
+"l": 1
+},
+{
+"w": "exaggerate",
+"p": "v.",
+"z": "夸大；exaggeration n.",
+"t": "media",
+"l": 1
+},
+{
+"w": "celebrity",
+"p": "n.",
+"z": "名人",
+"t": "media",
+"l": 1
+},
+{
+"w": "trend",
+"p": "n.",
+"z": "趋势、潮流；a growing trend",
+"t": "media",
+"l": 1
+},
+{
+"w": "viral",
+"p": "adj.",
+"z": "病毒式传播的；go viral 走红",
+"t": "media",
+"l": 1
+},
+{
+"w": "comment",
+"p": "n./v.",
+"z": "评论；comment on",
+"t": "media",
+"l": 1
+},
+{
+"w": "subscribe",
+"p": "v.",
+"z": "订阅；subscription n.",
+"t": "media",
+"l": 1
+},
+{
+"w": "inform",
+"p": "v.",
+"z": "通知；keep sb. informed",
+"t": "media",
+"l": 1
+},
+{
+"w": "emotion",
+"p": "n.",
+"z": "情绪；emotional adj. 情绪的、感人的",
+"t": "emo",
+"l": 1
+},
+{
+"w": "mood",
+"p": "n.",
+"z": "心情；in a good mood",
+"t": "emo",
+"l": 1
+},
+{
+"w": "attitude",
+"p": "n.",
+"z": "态度；attitude towards（态度题标志词）",
+"t": "emo",
+"l": 1
+},
+{
+"w": "confidence",
+"p": "n.",
+"z": "信心；be confident of / about",
+"t": "emo",
+"l": 1
+},
+{
+"w": "courage",
+"p": "n.",
+"z": "勇气；encourage / discourage",
+"t": "emo",
+"l": 1
+},
+{
+"w": "frustrated",
+"p": "adj.",
+"z": "沮丧的、受挫的；frustration n.",
+"t": "emo",
+"l": 1
+},
+{
+"w": "disappointed",
+"p": "adj.",
+"z": "失望的；be disappointed at / with",
+"t": "emo",
+"l": 1
+},
+{
+"w": "grateful",
+"p": "adj.",
+"z": "感激的；be grateful to sb. for sth.",
+"t": "emo",
+"l": 1
+},
+{
+"w": "sympathy",
+"p": "n.",
+"z": "同情；have sympathy for",
+"t": "emo",
+"l": 1
+},
+{
+"w": "embarrass",
+"p": "v.",
+"z": "使尴尬；embarrassed / embarrassing（易混）",
+"t": "emo",
+"l": 1
+},
+{
+"w": "apologize",
+"p": "v.",
+"z": "道歉；apologize to sb. for sth.",
+"t": "emo",
+"l": 1
+},
+{
+"w": "complain",
+"p": "v.",
+"z": "抱怨；complain about；complaint n.",
+"t": "emo",
+"l": 1
+},
+{
+"w": "argue",
+"p": "v.",
+"z": "争论；主张；argue that...（写作可用）",
+"t": "emo",
+"l": 1
+},
+{
+"w": "quarrel",
+"p": "n./v.",
+"z": "争吵",
+"t": "emo",
+"l": 1
+},
+{
+"w": "misunderstand",
+"p": "v.",
+"z": "误解；misunderstanding n.",
+"t": "emo",
+"l": 1
+},
+{
+"w": "trust",
+"p": "n./v.",
+"z": "信任；build trust between...",
+"t": "emo",
+"l": 1
+},
+{
+"w": "respect",
+"p": "n./v.",
+"z": "尊重；show respect for",
+"t": "emo",
+"l": 1
+},
+{
+"w": "generous",
+"p": "adj.",
+"z": "慷慨的；be generous with",
+"t": "emo",
+"l": 1
+},
+{
+"w": "lonely",
+"p": "adj.",
+"z": "孤独的；loneliness n.（独居、社交话题）",
+"t": "emo",
+"l": 1
+},
+{
+"w": "satisfy",
+"p": "v.",
+"z": "使满意；be satisfied with",
+"t": "emo",
+"l": 1
+},
+{
+"w": "inspire",
+"p": "v.",
+"z": "激励、启发；inspiration n.",
+"t": "emo",
+"l": 1
+},
+{
+"w": "appreciate",
+"p": "v.",
+"z": "感激；欣赏；I would appreciate it if you could...（书信万能）",
+"t": "emo",
+"l": 1
+},
+{
+"w": "government",
+"p": "n.",
+"z": "政府；the local government",
+"t": "gov",
+"l": 1
+},
+{
+"w": "policy",
+"p": "n.",
+"z": "政策；carry out a policy 实施政策",
+"t": "gov",
+"l": 1
+},
+{
+"w": "regulation",
+"p": "n.",
+"z": "规章、条例；rules and regulations",
+"t": "gov",
+"l": 1
+},
+{
+"w": "authority",
+"p": "n.",
+"z": "当局、权威；the authorities 当局",
+"t": "gov",
+"l": 1
+},
+{
+"w": "official",
+"p": "n./adj.",
+"z": "官员；官方的",
+"t": "gov",
+"l": 1
+},
+{
+"w": "citizen",
+"p": "n.",
+"z": "公民；senior citizens 老年人",
+"t": "gov",
+"l": 1
+},
+{
+"w": "public",
+"p": "adj./n.",
+"z": "公共的；公众；public transport 公共交通",
+"t": "gov",
+"l": 1
+},
+{
+"w": "facility",
+"p": "n.",
+"z": "设施；public facilities",
+"t": "gov",
+"l": 1
+},
+{
+"w": "infrastructure",
+"p": "n.",
+"z": "基础设施（翻译高频）",
+"t": "gov",
+"l": 1
+},
+{
+"w": "construct",
+"p": "v.",
+"z": "建造；construction n.；under construction",
+"t": "gov",
+"l": 1
+},
+{
+"w": "renovate",
+"p": "v.",
+"z": "翻新、改造",
+"t": "gov",
+"l": 1
+},
+{
+"w": "traffic",
+"p": "n.",
+"z": "交通（不可数）；traffic jam 堵车",
+"t": "gov",
+"l": 1
+},
+{
+"w": "commute",
+"p": "v./n.",
+"z": "通勤；daily commute",
+"t": "gov",
+"l": 1
+},
+{
+"w": "subway / metro",
+"p": "n.",
+"z": "地铁",
+"t": "gov",
+"l": 1
+},
+{
+"w": "pedestrian",
+"p": "n.",
+"z": "行人",
+"t": "gov",
+"l": 1
+},
+{
+"w": "safety",
+"p": "n.",
+"z": "安全；food safety 食品安全",
+"t": "gov",
+"l": 1
+},
+{
+"w": "measure",
+"p": "n./v.",
+"z": "措施；测量；take measures to do（写作必备）",
+"t": "gov",
+"l": 1
+},
+{
+"w": "reform",
+"p": "n./v.",
+"z": "改革",
+"t": "gov",
+"l": 1
+},
+{
+"w": "ban",
+"p": "v./n.",
+"z": "禁止；ban sb. from doing",
+"t": "gov",
+"l": 1
+},
+{
+"w": "permit",
+"p": "v./n.",
+"z": "允许；许可证；permit sb. to do",
+"t": "gov",
+"l": 1
+},
+{
+"w": "encourage",
+"p": "v.",
+"z": "鼓励；encourage sb. to do",
+"t": "gov",
+"l": 1
+},
+{
+"w": "raise",
+"p": "v.",
+"z": "提高、举起、筹集；raise funds / awareness",
+"t": "gov",
+"l": 1
+},
+{
+"w": "reduce",
+"p": "v.",
+"z": "减少；reduce...by 20%",
+"t": "gov",
+"l": 1
+},
+{
+"w": "indicate",
+"p": "v.",
+"z": "表明、显示；Studies indicate that...",
+"t": "argue",
+"l": 1
+},
+{
+"w": "suggest",
+"p": "v.",
+"z": "表明、暗示（不是\"建议\"！阅读里 90% 是这个意思）",
+"t": "argue",
+"l": 1
+},
+{
+"w": "imply",
+"p": "v.",
+"z": "暗示；What does the author imply?",
+"t": "argue",
+"l": 1
+},
+{
+"w": "assume",
+"p": "v.",
+"z": "假定、认为；It is assumed that...",
+"t": "argue",
+"l": 1
+},
+{
+"w": "conclude",
+"p": "v.",
+"z": "得出结论；conclusion n.",
+"t": "argue",
+"l": 1
+},
+{
+"w": "evidence",
+"p": "n.",
+"z": "证据（不可数）；evidence shows that",
+"t": "argue",
+"l": 1
+},
+{
+"w": "proof",
+"p": "n.",
+"z": "证明",
+"t": "argue",
+"l": 1
+},
+{
+"w": "contrast",
+"p": "n./v.",
+"z": "对比；in contrast to",
+"t": "argue",
+"l": 1
+},
+{
+"w": "compare",
+"p": "v.",
+"z": "比较；compared with",
+"t": "argue",
+"l": 1
+},
+{
+"w": "similar / same",
+"p": "adj.",
+"z": "相似的／相同的（选项偷换点）",
+"t": "argue",
+"l": 1
+},
+{
+"w": "differ",
+"p": "v.",
+"z": "不同；difference / different from",
+"t": "argue",
+"l": 1
+},
+{
+"w": "cause",
+"p": "v./n.",
+"z": "导致；原因；cause sb. to do",
+"t": "argue",
+"l": 1
+},
+{
+"w": "result",
+"p": "n./v.",
+"z": "结果；result in 导致／result from 由……造成",
+"t": "argue",
+"l": 1
+},
+{
+"w": "affect / effect",
+"p": "v./n.",
+"z": "影响（动词）／影响、效果（名词）——最容易混的一对",
+"t": "argue",
+"l": 1
+},
+{
+"w": "factor",
+"p": "n.",
+"z": "因素；a key factor",
+"t": "argue",
+"l": 1
+},
+{
+"w": "factor in",
+"p": "phr.",
+"z": "把……考虑在内",
+"t": "argue",
+"l": 1
+},
+{
+"w": "main / major",
+"p": "adj.",
+"z": "主要的；the main reason",
+"t": "argue",
+"l": 1
+},
+{
+"w": "minor",
+"p": "adj.",
+"z": "次要的（与 main 对立，常做干扰项）",
+"t": "argue",
+"l": 1
+},
+{
+"w": "specific",
+"p": "adj.",
+"z": "具体的；be specific about",
+"t": "argue",
+"l": 1
+},
+{
+"w": "general",
+"p": "adj.",
+"z": "总体的；in general 通常",
+"t": "argue",
+"l": 1
+},
+{
+"w": "accurate",
+"p": "adj.",
+"z": "准确的；accuracy n.",
+"t": "argue",
+"l": 1
+},
+{
+"w": "obvious",
+"p": "adj.",
+"z": "明显的；obviously adv.",
+"t": "argue",
+"l": 1
+},
+{
+"w": "apparent",
+"p": "adj.",
+"z": "表面上的、明显的",
+"t": "argue",
+"l": 1
+},
+{
+"w": "essential",
+"p": "adj.",
+"z": "必不可少的；be essential to",
+"t": "argue",
+"l": 1
+},
+{
+"w": "significant",
+"p": "adj.",
+"z": "显著的、重要的；significantly adv.",
+"t": "argue",
+"l": 1
+},
+{
+"w": "considerable",
+"p": "adj.",
+"z": "相当大的（≠ considerate 体贴的）",
+"t": "argue",
+"l": 1
+},
+{
+"w": "tend to",
+"p": "phr.",
+"z": "倾向于；tendency n.（结论句常客）",
+"t": "argue",
+"l": 1
+},
+{
+"w": "despite / although",
+"p": "prep./conj.",
+"z": "尽管（转折信号，答案常在后面）",
+"t": "argue",
+"l": 1
+},
+{
+"w": "however",
+"p": "adv.",
+"z": "然而（看到它，答案就在附近）",
+"t": "argue",
+"l": 1
+},
+{
+"w": "increase / decrease",
+"p": "v./n.",
+"z": "增加／减少；increase by 30%（增幅）／increase to 30%（增到）",
+"t": "data",
+"l": 1
+},
+{
+"w": "rise / fall",
+"p": "v./n.",
+"z": "上升／下降（不及物，无被动）",
+"t": "data",
+"l": 1
+},
+{
+"w": "decline",
+"p": "v./n.",
+"z": "下降、衰退；a sharp decline",
+"t": "data",
+"l": 1
+},
+{
+"w": "double / triple",
+"p": "v.",
+"z": "翻倍／增至三倍",
+"t": "data",
+"l": 1
+},
+{
+"w": "account for",
+"p": "phr.",
+"z": "占（比例）；解释",
+"t": "data",
+"l": 1
+},
+{
+"w": "percentage",
+"p": "n.",
+"z": "百分比；a large percentage of",
+"t": "data",
+"l": 1
+},
+{
+"w": "average",
+"p": "n./adj.",
+"z": "平均（数）；on average",
+"t": "data",
+"l": 1
+},
+{
+"w": "total",
+"p": "n./adj.",
+"z": "总数；总的",
+"t": "data",
+"l": 1
+},
+{
+"w": "roughly / approximately",
+"p": "adv.",
+"z": "大约（写作替换 about）",
+"t": "data",
+"l": 1
+},
+{
+"w": "slightly",
+"p": "adv.",
+"z": "略微；slightly higher",
+"t": "data",
+"l": 1
+},
+{
+"w": "sharply",
+"p": "adv.",
+"z": "急剧地；rise sharply",
+"t": "data",
+"l": 1
+},
+{
+"w": "remain",
+"p": "v.",
+"z": "保持、仍然是；remain unchanged",
+"t": "data",
+"l": 1
+},
+{
+"w": "stable",
+"p": "adj.",
+"z": "稳定的；remain stable",
+"t": "data",
+"l": 1
+},
+{
+"w": "majority / minority",
+"p": "n.",
+"z": "多数／少数；the vast majority of",
+"t": "data",
+"l": 1
+},
+{
+"w": "nearly / almost",
+"p": "adv.",
+"z": "几乎（数字题最爱考）",
+"t": "data",
+"l": 1
+},
+{
+"w": "at least / at most",
+"p": "phr.",
+"z": "至少／至多",
+"t": "data",
+"l": 1
+},
+{
+"w": "twice / half",
+"p": "adv./n.",
+"z": "两倍／一半；twice as many as",
+"t": "data",
+"l": 1
+}
+],
+"phrases": [
+{
+"en": "account for",
+"zh": "占（比例）；解释",
+"note": "Women account for 60% of the students."
+},
+{
+"en": "adapt to",
+"zh": "适应",
+"note": "adapt to the new environment（≠ adopt 采纳）"
+},
+{
+"en": "add up to",
+"zh": "总计；意味着",
+"note": "The costs add up to 500 yuan."
+},
+{
+"en": "apply for / to",
+"zh": "申请／适用于",
+"note": "apply for a scholarship"
+},
+{
+"en": "appeal to",
+"zh": "吸引；呼吁",
+"note": "The idea appeals to young people."
+},
+{
+"en": "attach importance to",
+"zh": "重视",
+"note": "写作高频：We should attach importance to..."
+},
+{
+"en": "break down",
+"zh": "出故障；崩溃；分解",
+"note": "My car broke down on the way."
+},
+{
+"en": "bring about",
+"zh": "带来、引起",
+"note": "Technology has brought about great changes."
+},
+{
+"en": "bring up",
+"zh": "抚养；提出",
+"note": "bring up a question"
+},
+{
+"en": "call off",
+"zh": "取消",
+"note": "The meeting was called off."
+},
+{
+"en": "carry out",
+"zh": "执行、实施",
+"note": "carry out a survey / a plan"
+},
+{
+"en": "come up with",
+"zh": "想出（主意）",
+"note": "come up with a solution"
+},
+{
+"en": "count on",
+"zh": "依靠、指望",
+"note": "You can count on me."
+},
+{
+"en": "cut down on",
+"zh": "减少（摄入、开支）",
+"note": "cut down on sugar"
+},
+{
+"en": "deal with",
+"zh": "处理、应对",
+"note": "deal with pressure"
+},
+{
+"en": "end up",
+"zh": "最终（成为／处于）",
+"note": "He ended up working in a bank."
+},
+{
+"en": "figure out",
+"zh": "弄明白、算出",
+"note": "figure out the problem"
+},
+{
+"en": "focus on",
+"zh": "集中于",
+"note": "focus on the key points"
+},
+{
+"en": "get rid of",
+"zh": "摆脱、去掉",
+"note": "get rid of bad habits"
+},
+{
+"en": "give up",
+"zh": "放弃",
+"note": "give up smoking"
+},
+{
+"en": "go through",
+"zh": "经历；仔细检查",
+"note": "go through a hard time"
+},
+{
+"en": "hand in",
+"zh": "上交",
+"note": "hand in the paper before Friday"
+},
+{
+"en": "hold on",
+"zh": "稍等；（电话）不挂",
+"note": "Hold on, please.（听力必考）"
+},
+{
+"en": "keep up with",
+"zh": "跟上",
+"note": "keep up with the pace"
+},
+{
+"en": "look forward to",
+"zh": "期待（to 后接 doing）",
+"note": "look forward to hearing from you"
+},
+{
+"en": "make up for",
+"zh": "弥补",
+"note": "make up for the lost time"
+},
+{
+"en": "make sense",
+"zh": "有道理、讲得通",
+"note": "That doesn't make sense."
+},
+{
+"en": "pay off",
+"zh": "得到回报；还清",
+"note": "Hard work pays off."
+},
+{
+"en": "pick up",
+"zh": "接人；学会；好转",
+"note": "pick you up at the station"
+},
+{
+"en": "point out",
+"zh": "指出",
+"note": "point out the mistake"
+},
+{
+"en": "put off",
+"zh": "推迟",
+"note": "put off the meeting till Monday"
+},
+{
+"en": "put up with",
+"zh": "忍受",
+"note": "can't put up with the noise"
+},
+{
+"en": "refer to",
+"zh": "提到；参考；指的是",
+"note": "What does \"it\" refer to?"
+},
+{
+"en": "result in / from",
+"zh": "导致／由……造成",
+"note": "in = 结果，from = 原因（别搞反）"
+},
+{
+"en": "set up",
+"zh": "建立、设立",
+"note": "set up a company"
+},
+{
+"en": "show up",
+"zh": "出现、到场",
+"note": "He didn't show up."
+},
+{
+"en": "take on",
+"zh": "承担；呈现",
+"note": "take on more responsibility"
+},
+{
+"en": "take up",
+"zh": "占据（时间／空间）；开始从事",
+"note": "take up too much time"
+},
+{
+"en": "turn out",
+"zh": "结果是",
+"note": "It turned out to be a mistake."
+},
+{
+"en": "work out",
+"zh": "锻炼；解决；结果是",
+"note": "work out at the gym"
+},
+{
+"en": "in addition to",
+"zh": "除……之外（还）",
+"note": "后接名词或 doing"
+},
+{
+"en": "in advance",
+"zh": "提前",
+"note": "book in advance 提前预订"
+},
+{
+"en": "in charge of",
+"zh": "负责",
+"note": "be in charge of the project"
+},
+{
+"en": "in contrast to",
+"zh": "与……相比（对照）",
+"note": "写作对比段开头"
+},
+{
+"en": "in favor of",
+"zh": "支持、赞成",
+"note": "be in favor of the plan"
+},
+{
+"en": "in general",
+"zh": "总的来说",
+"note": "= generally speaking"
+},
+{
+"en": "in particular",
+"zh": "尤其",
+"note": "= especially"
+},
+{
+"en": "in person",
+"zh": "亲自",
+"note": "come in person"
+},
+{
+"en": "in public",
+"zh": "当众",
+"note": "speak in public"
+},
+{
+"en": "in terms of",
+"zh": "就……而言",
+"note": "in terms of price 就价格而言"
+},
+{
+"en": "in the long run",
+"zh": "从长远看",
+"note": "写作结论句常用"
+},
+{
+"en": "in vain",
+"zh": "徒劳",
+"note": "try in vain 白费力气"
+},
+{
+"en": "on behalf of",
+"zh": "代表",
+"note": "on behalf of our class"
+},
+{
+"en": "on purpose",
+"zh": "故意地",
+"note": "≠ by accident 偶然"
+},
+{
+"en": "on the whole",
+"zh": "总体上",
+"note": "= generally"
+},
+{
+"en": "at the expense of",
+"zh": "以……为代价",
+"note": "at the expense of health"
+},
+{
+"en": "at the cost of",
+"zh": "以……为代价",
+"note": "近义替换"
+},
+{
+"en": "at random",
+"zh": "随机地",
+"note": "choose at random"
+},
+{
+"en": "at present",
+"zh": "目前",
+"note": "= currently"
+},
+{
+"en": "by accident",
+"zh": "偶然",
+"note": "= by chance"
+},
+{
+"en": "by means of",
+"zh": "通过……方式",
+"note": "by means of technology"
+},
+{
+"en": "by no means",
+"zh": "绝不",
+"note": "倒装：By no means should we..."
+},
+{
+"en": "for the sake of",
+"zh": "为了……的缘故",
+"note": "for the sake of health"
+},
+{
+"en": "with regard to",
+"zh": "关于",
+"note": "= regarding"
+},
+{
+"en": "without doubt",
+"zh": "毫无疑问",
+"note": "写作开头可用"
+},
+{
+"en": "regardless of",
+"zh": "不管、不顾",
+"note": "regardless of the weather"
+},
+{
+"en": "thanks to",
+"zh": "多亏、由于",
+"note": "thanks to your help"
+},
+{
+"en": "due to",
+"zh": "由于（可作表语）",
+"note": "The delay was due to the rain."
+},
+{
+"en": "apart from",
+"zh": "除……之外",
+"note": "兼有 except 和 besides 两义"
+},
+{
+"en": "as a result of",
+"zh": "由于",
+"note": "as a result of the policy"
+},
+{
+"en": "however / yet",
+"zh": "转折",
+"note": "答案高发区：转折后常是作者真实观点"
+},
+{
+"en": "but / while / whereas",
+"zh": "对比",
+"note": "前后取相反，选项常考\"对比中的一方\""
+},
+{
+"en": "although / though / despite",
+"zh": "让步",
+"note": "前半是\"退\"，主句才是重点"
+},
+{
+"en": "therefore / thus / hence",
+"zh": "因果（果）",
+"note": "结论句，主旨题答案常在附近"
+},
+{
+"en": "because / since / as",
+"zh": "因果（因）",
+"note": "问 why 时直接定位"
+},
+{
+"en": "for example / such as",
+"zh": "举例",
+"note": "例子本身不考，例子证明的观点才考"
+},
+{
+"en": "in fact / actually",
+"zh": "转折性强调",
+"note": "后面常是对前文的修正，必考"
+},
+{
+"en": "moreover / furthermore",
+"zh": "递进",
+"note": "补充论据，可略读"
+},
+{
+"en": "in other words",
+"zh": "解释",
+"note": "前后是同义替换，直接抄答案"
+},
+{
+"en": "on the contrary",
+"zh": "相反",
+"note": "否定前文，考\"作者不同意什么\""
+},
+{
+"en": "as a result",
+"zh": "结果",
+"note": "结论"
+},
+{
+"en": "first / then / finally",
+"zh": "顺序",
+"note": "过程说明文、新闻事件顺序"
+},
+{
+"en": "according to",
+"zh": "信息来源",
+"note": "题干定位词，答案就在其后"
+},
+{
+"en": "it is reported that",
+"zh": "报道",
+"note": "新闻听力/阅读中的\"据称\""
+},
+{
+"en": "some...others...",
+"zh": "并列观点",
+"note": "观点题：问\"一些人认为\""
+},
+{
+"en": "not...but...",
+"zh": "否定+肯定",
+"note": "重点在 but 后"
+},
+{
+"en": "rather than",
+"zh": "而不是",
+"note": "否定后者，肯定前者"
+},
+{
+"en": "instead of",
+"zh": "代替",
+"note": "同上"
+},
+{
+"en": "above all",
+"zh": "最重要的是",
+"note": "主旨提示"
+},
+{
+"en": "after all",
+"zh": "毕竟",
+"note": "让步性结论"
+},
+{
+"en": "in short / in brief",
+"zh": "简言之",
+"note": "总结句，主旨题必看"
+},
+{
+"en": "as long as",
+"zh": "只要",
+"note": "条件句"
+},
+{
+"en": "unless",
+"zh": "除非",
+"note": "= if not"
+},
+{
+"en": "even if / even though",
+"zh": "即使",
+"note": "让步，非事实"
+},
+{
+"en": "so that",
+"zh": "以便；结果",
+"note": "目的或结果"
+},
+{
+"en": "be in favor of",
+"zh": "支持 +",
+"note": "支持某方案"
+},
+{
+"en": "be opposed to",
+"zh": "反对 −",
+"note": "to 是介词，后接 doing"
+},
+{
+"en": "approve of",
+"zh": "赞成 +",
+"note": "approve of the decision"
+},
+{
+"en": "object to",
+"zh": "反对 −",
+"note": "object to doing"
+},
+{
+"en": "be skeptical about",
+"zh": "怀疑 ±",
+"note": "态度题高频\"怀疑\""
+},
+{
+"en": "be critical of",
+"zh": "批评 −",
+"note": "作者批评某做法"
+},
+{
+"en": "be indifferent to",
+"zh": "漠不关心 0",
+"note": "干扰项最爱（作者一般不会漠不关心）"
+},
+{
+"en": "be optimistic about",
+"zh": "乐观 +",
+"note": "对未来的态度"
+},
+{
+"en": "be pessimistic about",
+"zh": "悲观 −",
+"note": "与上面对立"
+},
+{
+"en": "be concerned about",
+"zh": "担忧 −",
+"note": "对问题的关切"
+},
+{
+"en": "be aware of",
+"zh": "意识到",
+"note": "中性"
+},
+{
+"en": "take...for granted",
+"zh": "认为理所当然 −",
+"note": "常考\"我们忽视了什么\""
+},
+{
+"en": "hold the view that",
+"zh": "认为",
+"note": "写作立论"
+},
+{
+"en": "it is widely believed that",
+"zh": "普遍认为",
+"note": "写作开头"
+},
+{
+"en": "there is no denying that",
+"zh": "不可否认",
+"note": "写作让步段"
+},
+{
+"en": "from my perspective",
+"zh": "在我看来",
+"note": "替换 in my opinion"
+},
+{
+"en": "as far as I am concerned",
+"zh": "就我而言",
+"note": "同上"
+},
+{
+"en": "in my eyes",
+"zh": "在我看来",
+"note": "口语化，慎用"
+},
+{
+"en": "it goes without saying that",
+"zh": "不言而喻",
+"note": "高级句型"
+},
+{
+"en": "there is no shortcut to",
+"zh": "……没有捷径",
+"note": "议论金句"
+},
+{
+"en": "a great deal of",
+"zh": "大量（+不可数）",
+"note": "≠ a great many（+可数）"
+},
+{
+"en": "a number of",
+"zh": "许多（+可数复数）",
+"note": "谓语用复数"
+},
+{
+"en": "the number of",
+"zh": "……的数量",
+"note": "谓语用单数（考点）"
+},
+{
+"en": "plenty of",
+"zh": "充足的",
+"note": "可数不可数均可"
+},
+{
+"en": "the majority of",
+"zh": "大多数",
+"note": "+可数复数"
+},
+{
+"en": "a minority of",
+"zh": "少数",
+"note": "对立"
+},
+{
+"en": "as many as",
+"zh": "多达（可数）",
+"note": "数字听力"
+},
+{
+"en": "as much as",
+"zh": "多达（不可数／程度）",
+"note": "数字听力"
+},
+{
+"en": "up to",
+"zh": "高达；多达",
+"note": "up to 50% off"
+},
+{
+"en": "no more than",
+"zh": "仅仅（= only）",
+"note": "语气轻"
+},
+{
+"en": "not more than",
+"zh": "不超过",
+"note": "客观"
+},
+{
+"en": "more than",
+"zh": "超过；不仅仅是",
+"note": "more than a teacher"
+},
+{
+"en": "less than",
+"zh": "少于",
+"note": ""
+},
+{
+"en": "at least",
+"zh": "至少",
+"note": ""
+},
+{
+"en": "by far",
+"zh": "……得多（最高级加强）",
+"note": "by far the best"
+},
+{
+"en": "to some extent",
+"zh": "在某种程度上",
+"note": "写作让步"
+},
+{
+"en": "more or less",
+"zh": "或多或少",
+"note": ""
+},
+{
+"en": "sooner or later",
+"zh": "迟早",
+"note": ""
+},
+{
+"en": "from time to time",
+"zh": "偶尔",
+"note": "= occasionally"
+},
+{
+"en": "in the meantime",
+"zh": "与此同时",
+"note": "= meanwhile"
+}
+],
+"syn": [
+{
+"a": "important",
+"b": "significant / crucial / vital / essential",
+"zh": "重要的"
+},
+{
+"a": "many / a lot of",
+"b": "numerous / a large number of / considerable",
+"zh": "许多"
+},
+{
+"a": "increase",
+"b": "rise / grow / climb / go up",
+"zh": "增加"
+},
+{
+"a": "decrease",
+"b": "decline / drop / fall / reduce",
+"zh": "减少"
+},
+{
+"a": "cause",
+"b": "lead to / result in / give rise to / bring about",
+"zh": "导致"
+},
+{
+"a": "because of",
+"b": "due to / owing to / as a result of",
+"zh": "由于"
+},
+{
+"a": "solve",
+"b": "tackle / address / deal with / handle",
+"zh": "解决"
+},
+{
+"a": "think",
+"b": "believe / argue / hold the view / maintain",
+"zh": "认为"
+},
+{
+"a": "show",
+"b": "indicate / demonstrate / reveal / suggest",
+"zh": "表明"
+},
+{
+"a": "need",
+"b": "require / call for / demand",
+"zh": "需要"
+},
+{
+"a": "help",
+"b": "assist / contribute to / facilitate",
+"zh": "有助于"
+},
+{
+"a": "stop",
+"b": "prevent / prohibit / ban / give up",
+"zh": "阻止"
+},
+{
+"a": "start",
+"b": "begin / launch / initiate",
+"zh": "开始"
+},
+{
+"a": "keep",
+"b": "maintain / preserve / retain",
+"zh": "保持"
+},
+{
+"a": "change",
+"b": "transform / alter / shift",
+"zh": "改变"
+},
+{
+"a": "buy",
+"b": "purchase",
+"zh": "购买"
+},
+{
+"a": "get",
+"b": "obtain / acquire / gain",
+"zh": "获得"
+},
+{
+"a": "use",
+"b": "utilize / employ / make use of",
+"zh": "使用"
+},
+{
+"a": "cheap",
+"b": "affordable / inexpensive / economical",
+"zh": "便宜的"
+},
+{
+"a": "expensive",
+"b": "costly / pricey",
+"zh": "贵的"
+},
+{
+"a": "difficult",
+"b": "challenging / tough / demanding",
+"zh": "困难的"
+},
+{
+"a": "easy",
+"b": "simple / effortless / convenient",
+"zh": "容易的"
+},
+{
+"a": "famous",
+"b": "well-known / renowned / celebrated",
+"zh": "著名的"
+},
+{
+"a": "good",
+"b": "beneficial / favorable / positive",
+"zh": "好的"
+},
+{
+"a": "bad",
+"b": "harmful / negative / damaging",
+"zh": "坏的"
+},
+{
+"a": "happy",
+"b": "delighted / pleased / satisfied",
+"zh": "高兴的"
+},
+{
+"a": "worried",
+"b": "concerned / anxious",
+"zh": "担心的"
+},
+{
+"a": "angry",
+"b": "annoyed / irritated",
+"zh": "生气的"
+},
+{
+"a": "tired",
+"b": "exhausted / worn out",
+"zh": "疲惫的"
+},
+{
+"a": "smart",
+"b": "intelligent / clever / brilliant",
+"zh": "聪明的"
+},
+{
+"a": "lazy",
+"b": "idle / inactive",
+"zh": "懒的"
+},
+{
+"a": "quick",
+"b": "rapid / swift / prompt",
+"zh": "快速的"
+},
+{
+"a": "slow",
+"b": "gradual / sluggish",
+"zh": "缓慢的"
+},
+{
+"a": "old people",
+"b": "the elderly / senior citizens / the aged",
+"zh": "老年人"
+},
+{
+"a": "young people",
+"b": "the young / teenagers / youngsters",
+"zh": "年轻人"
+},
+{
+"a": "children",
+"b": "kids / youngsters / minors",
+"zh": "孩子"
+},
+{
+"a": "job",
+"b": "career / position / occupation / post",
+"zh": "工作"
+},
+{
+"a": "company",
+"b": "firm / enterprise / corporation",
+"zh": "公司"
+},
+{
+"a": "boss",
+"b": "employer / manager / supervisor",
+"zh": "老板"
+},
+{
+"a": "worker",
+"b": "employee / staff / workforce",
+"zh": "员工"
+},
+{
+"a": "money",
+"b": "funds / income / budget / finance",
+"zh": "钱"
+},
+{
+"a": "problem",
+"b": "issue / challenge / difficulty",
+"zh": "问题"
+},
+{
+"a": "answer",
+"b": "solution / response / reply",
+"zh": "答案"
+},
+{
+"a": "idea",
+"b": "concept / notion / thought",
+"zh": "想法"
+},
+{
+"a": "way",
+"b": "approach / method / means",
+"zh": "方法"
+},
+{
+"a": "part",
+"b": "component / section / element",
+"zh": "部分"
+},
+{
+"a": "whole",
+"b": "entire / complete / overall",
+"zh": "整体"
+},
+{
+"a": "about",
+"b": "approximately / roughly / around",
+"zh": "大约"
+},
+{
+"a": "almost",
+"b": "nearly / practically / virtually",
+"zh": "几乎"
+},
+{
+"a": "often",
+"b": "frequently / regularly / commonly",
+"zh": "经常"
+},
+{
+"a": "sometimes",
+"b": "occasionally / at times",
+"zh": "有时"
+},
+{
+"a": "always",
+"b": "constantly / consistently",
+"zh": "总是"
+},
+{
+"a": "never",
+"b": "seldom / rarely / hardly ever",
+"zh": "从不"
+},
+{
+"a": "but",
+"b": "however / nevertheless / yet / whereas",
+"zh": "但是"
+},
+{
+"a": "so",
+"b": "therefore / thus / consequently / hence",
+"zh": "因此"
+},
+{
+"a": "for example",
+"b": "for instance / such as / to illustrate",
+"zh": "例如"
+},
+{
+"a": "in fact",
+"b": "actually / as a matter of fact",
+"zh": "事实上"
+},
+{
+"a": "in short",
+"b": "in brief / to sum up / in conclusion",
+"zh": "简言之"
+},
+{
+"a": "because",
+"b": "since / as / now that",
+"zh": "因为"
+},
+{
+"a": "although",
+"b": "though / even though / while",
+"zh": "尽管"
+},
+{
+"a": "if",
+"b": "provided that / as long as / on condition that",
+"zh": "如果"
+}
+],
+"scenes": [
+{
+"name": "校园注册 / 选课",
+"words": [
+"register for a course",
+"sign up",
+"semester",
+"credit",
+"compulsory/optional course",
+"drop the course",
+"add a class",
+"full",
+"waiting list",
+"tuition",
+"student ID",
+"freshman / sophomore / junior / senior",
+"syllabus",
+"timetable",
+"lecture hall"
+]
+},
+{
+"name": "图书馆",
+"words": [
+"borrow / return / renew a book",
+"due date",
+"overdue fine",
+"reserve",
+"reference book",
+"journal",
+"periodical",
+"copy",
+"library card",
+"checkout desk",
+"stack",
+"in stock / out of stock"
+]
+},
+{
+"name": "作业与考试",
+"words": [
+"assignment",
+"essay",
+"paper",
+"deadline",
+"extension",
+"hand in",
+"presentation",
+"group project",
+"mid-term / final exam",
+"grade",
+"score",
+"pass / fail",
+"make up an exam",
+"cheat sheet",
+"review"
+]
+},
+{
+"name": "租房",
+"words": [
+"apartment",
+"flat",
+"dormitory",
+"rent",
+"deposit",
+"lease",
+"landlord",
+"tenant",
+"roommate",
+"utilities",
+"furnished",
+"air-conditioning",
+"heating",
+"move in / out",
+"neighborhood",
+"suburb",
+"downtown"
+]
+},
+{
+"name": "兼职与求职",
+"words": [
+"part-time job",
+"apply for",
+"interview",
+"résumé",
+"experience",
+"qualification",
+"salary",
+"wage",
+"hourly pay",
+"shift",
+"position",
+"vacancy",
+"hire",
+"fire",
+"boss",
+"colleague",
+"intern",
+"promotion"
+]
+},
+{
+"name": "银行与钱",
+"words": [
+"open an account",
+"deposit",
+"withdraw",
+"balance",
+"interest rate",
+"transfer",
+"cash",
+"check",
+"credit card",
+"ATM",
+"currency",
+"exchange rate",
+"fee",
+"loan"
+]
+},
+{
+"name": "餐厅",
+"words": [
+"menu",
+"order",
+"reserve a table",
+"for two",
+"main course",
+"dessert",
+"drink",
+"bill / check",
+"tip",
+"take away",
+"spicy",
+"vegetarian",
+"waiter",
+"buffet",
+"buffet-style",
+"sold out"
+]
+},
+{
+"name": "购物",
+"words": [
+"on sale",
+"discount",
+"20% off",
+"size",
+"color",
+"try on",
+"fit",
+"refund",
+"exchange",
+"receipt",
+"warranty",
+"in stock",
+"brand",
+"price tag",
+"cash or card"
+]
+},
+{
+"name": "交通出行",
+"words": [
+"platform",
+"ticket",
+"one-way / round trip",
+"delay",
+"cancel",
+"board",
+"departure",
+"arrival",
+"gate",
+"flight",
+"subway",
+"bus stop",
+"traffic jam",
+"rush hour",
+"fare",
+"transfer（换乘）"
+]
+},
+{
+"name": "医院与身体",
+"words": [
+"make an appointment",
+"symptom",
+"headache",
+"fever",
+"cough",
+"cold",
+"hurt",
+"injure",
+"prescribe",
+"medicine",
+"pill",
+"dose",
+"check-up",
+"dentist",
+"emergency",
+"recover"
+]
+},
+{
+"name": "旅行与酒店",
+"words": [
+"book / reserve a room",
+"check in / out",
+"single / double room",
+"available",
+"view",
+"luggage",
+"passport",
+"visa",
+"sightseeing",
+"guide",
+"tour",
+"package tour",
+"souvenir",
+"souvenir shop"
+]
+},
+{
+"name": "通知与天气",
+"words": [
+"announcement",
+"notice",
+"due to",
+"postpone",
+"cancel",
+"be held",
+"participants",
+"free of charge",
+"in advance",
+"forecast",
+"shower",
+"thunderstorm",
+"temperature",
+"humid",
+"chilly"
+]
+}
+],
+"upgrade": [
+{
+"a": "very important",
+"b": "crucial / vital / essential",
+"ex": "It is crucial for students to manage their time."
+},
+{
+"a": "many",
+"b": "a large number of / numerous",
+"ex": "Numerous studies have shown..."
+},
+{
+"a": "good",
+"b": "beneficial / favorable",
+"ex": "Regular exercise is beneficial to health."
+},
+{
+"a": "bad",
+"b": "harmful / negative",
+"ex": "It has a negative effect on teenagers."
+},
+{
+"a": "think",
+"b": "hold the view that / believe that",
+"ex": "I hold the view that..."
+},
+{
+"a": "get",
+"b": "obtain / acquire / gain",
+"ex": "acquire practical skills"
+},
+{
+"a": "help",
+"b": "contribute to / facilitate",
+"ex": "It contributes to a better environment."
+},
+{
+"a": "cause",
+"b": "lead to / result in / give rise to",
+"ex": "Stress can lead to health problems."
+},
+{
+"a": "solve",
+"b": "tackle / address / deal with",
+"ex": "We should tackle this problem."
+},
+{
+"a": "show",
+"b": "demonstrate / reveal / indicate",
+"ex": "The survey reveals that..."
+},
+{
+"a": "use",
+"b": "make use of / take advantage of",
+"ex": "make full use of our time"
+},
+{
+"a": "more and more",
+"b": "a growing number of",
+"ex": "A growing number of people prefer..."
+},
+{
+"a": "in my opinion",
+"b": "From my perspective / As far as I am concerned",
+"ex": "From my perspective, ..."
+},
+{
+"a": "but",
+"b": "however / nevertheless / whereas",
+"ex": "However, others argue that..."
+},
+{
+"a": "so",
+"b": "therefore / as a result / consequently",
+"ex": "Therefore, measures should be taken."
+}
+]
+}

@@ -1,0 +1,17 @@
+# æ„å»ºå·¥å…·ä¸ä¸­é—´äº§ç‰©ï¼ˆä½“ç§¯å¤§ï¼Œä¸è¦æäº¤ï¼‰
+build_tools/
+_build/
+_shots/
+node_modules/
+*.zip
+
+# ç¼–è¾‘å™¨
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# ´ò°üÖĞ¼ä²úÎï£¨ÓÉ scripts/build_apk.py Éú³É£©
+android-src/assets/
+
+# ×Ô¼ì½ØÍ¼£¨±¾µØÑéÖ¤ÓÃ£©
+_shots_file/

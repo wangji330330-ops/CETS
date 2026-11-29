@@ -1,0 +1,88 @@
+[
+{"cat":"节日与习俗","items":[
+{"en":"the Spring Festival","zh":"春节"},
+{"en":"the Lantern Festival","zh":"元宵节"},
+{"en":"the Dragon Boat Festival","zh":"端午节"},
+{"en":"the Mid-Autumn Festival","zh":"中秋节"},
+{"en":"Lunar New Year's Eve","zh":"除夕"},
+{"en":"reunion dinner","zh":"团圆饭"},
+{"en":"set off fireworks","zh":"放烟花"},
+{"en":"dragon boat racing","zh":"赛龙舟"},
+{"en":"mooncake","zh":"月饼"},
+{"en":"honor the elderly","zh":"敬老"},
+{"en":"folk custom","zh":"民俗"},
+{"en":"auspicious","zh":"吉祥的"}
+]},
+{"cat":"建筑与古迹","items":[
+{"en":"the Great Wall","zh":"长城"},
+{"en":"the Forbidden City","zh":"故宫"},
+{"en":"the Terracotta Warriors","zh":"兵马俑"},
+{"en":"the Mogao Caves","zh":"莫高窟"},
+{"en":"classical gardens","zh":"古典园林"},
+{"en":"courtyard","zh":"庭院"},
+{"en":"archway","zh":"牌楼"},
+{"en":"pagoda","zh":"塔"},
+{"en":"UNESCO World Heritage Site","zh":"世界文化遗产"},
+{"en":"cultural relic","zh":"文物"}
+]},
+{"cat":"艺术与工艺","items":[
+{"en":"Peking Opera","zh":"京剧"},
+{"en":"calligraphy","zh":"书法"},
+{"en":"traditional Chinese painting","zh":"国画"},
+{"en":"paper-cutting","zh":"剪纸"},
+{"en":"shadow play","zh":"皮影戏"},
+{"en":"porcelain","zh":"瓷器"},
+{"en":"embroidery","zh":"刺绣"},
+{"en":"silk","zh":"丝绸"},
+{"en":"intangible cultural heritage","zh":"非物质文化遗产"},
+{"en":"pass down from generation to generation","zh":"代代相传"}
+]},
+{"cat":"饮食与茶","items":[
+{"en":"dumpling","zh":"饺子"},
+{"en":"hot pot","zh":"火锅"},
+{"en":"roast duck","zh":"烤鸭"},
+{"en":"steamed bun","zh":"包子"},
+{"en":"tea culture","zh":"茶文化"},
+{"en":"green tea","zh":"绿茶"},
+{"en":"flavor","zh":"风味"},
+{"en":"cooking method","zh":"烹饪方法"},
+{"en":"banquet","zh":"宴席"},
+{"en":"local cuisine","zh":"地方菜系"}
+]},
+{"cat":"中医与养生","items":[
+{"en":"traditional Chinese medicine","zh":"中医"},
+{"en":"herbal medicine","zh":"草药"},
+{"en":"acupuncture","zh":"针灸"},
+{"en":"massage","zh":"推拿"},
+{"en":"tai chi","zh":"太极"},
+{"en":"balance of yin and yang","zh":"阴阳平衡"},
+{"en":"keep fit","zh":"养生"},
+{"en":"prevent disease","zh":"防病"}
+]},
+{"cat":"现代中国","items":[
+{"en":"high-speed railway","zh":"高铁"},
+{"en":"mobile payment","zh":"移动支付"},
+{"en":"e-commerce","zh":"电子商务"},
+{"en":"live streaming","zh":"直播"},
+{"en":"sharing economy","zh":"共享经济"},
+{"en":"new energy vehicle","zh":"新能源汽车"},
+{"en":"space station","zh":"空间站"},
+{"en":"rural revitalization","zh":"乡村振兴"},
+{"en":"poverty alleviation","zh":"扶贫"},
+{"en":"waste sorting","zh":"垃圾分类"},
+{"en":"renewable energy","zh":"可再生能源"},
+{"en":"aging population","zh":"人口老龄化"}
+]},
+{"cat":"写作万能替换","items":[
+{"en":"crucial","zh":"重要的"},
+{"en":"beneficial","zh":"有益的"},
+{"en":"a growing number of","zh":"越来越多的"},
+{"en":"contribute to","zh":"有助于"},
+{"en":"tackle","zh":"解决"},
+{"en":"reveal","zh":"表明"},
+{"en":"make full use of","zh":"充分利用"},
+{"en":"from my perspective","zh":"在我看来"},
+{"en":"therefore","zh":"因此"},
+{"en":"nevertheless","zh":"然而"}
+]}
+]
