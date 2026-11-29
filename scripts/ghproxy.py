@@ -21,6 +21,18 @@ DOH = ("223.5.5.5", 443)
 _cache = {}
 _lock = threading.Lock()
 
+# 实测可用的固定映射（DoH 偶尔会返回不稳定的解析结果，这里以真实 GitHub 边缘 IP 为准）
+STATIC = {
+    "github.com": "20.205.243.166",
+    "api.github.com": "20.205.243.168",
+    "codeload.github.com": "20.205.243.165",
+    "uploads.github.com": "20.205.243.166",
+    "objects.githubusercontent.com": "185.199.108.133",
+    "raw.githubusercontent.com": "185.199.108.133",
+    "gist.githubusercontent.com": "185.199.108.133",
+    "wangji330330-ops.github.io": "185.199.108.153",
+}
+
 
 def doh_resolve(host):
     """用阿里 DoH 解析 A 记录；返回 IP 字符串。"""
@@ -44,6 +56,10 @@ def resolve(host):
     with _lock:
         if host in _cache:
             return _cache[host]
+    if host in STATIC:
+        with _lock:
+            _cache[host] = STATIC[host]
+        return STATIC[host]
     ip = None
     try:
         ip = socket.gethostbyname(host)          # 系统 DNS 能解析就直接用

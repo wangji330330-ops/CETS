@@ -18,3 +18,7 @@ _shots_file/
 
 # 线上截图
 _shots_live/
+
+# 本地日志
+*.log
+_proxy.out
